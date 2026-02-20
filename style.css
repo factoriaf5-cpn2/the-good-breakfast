@@ -1,0 +1,43 @@
+body{background-color: #cfe4eb;} 
+h1{
+    color: #007396;
+    font-size: 25px;
+}
+h4{
+    color: #007396;
+}
+
+img{ 
+    height: 120px;
+    width: 100px;
+    
+
+  margin:auto;
+  border-collapse:collapse;
+
+}
+tr{
+    color: #000000;
+}
+th, td{
+  border:1px solid #92ad8d;
+
+  padding:5px;
+}
+
+th, td {
+  background:#c5dfbd;
+}
+
+img{
+  border: radius 3px;
+}
+footer{
+  h4{
+    font-size: x-large;
+    color: #546b4f;
+  }
+    font-size: x-large;
+    font-family: initial;font-style: unset;
+    color: #546b4f;
+}
