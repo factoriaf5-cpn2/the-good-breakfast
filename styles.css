@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #9A3531;
+    color: #222;
+}
+
+header {
+    background-color: #f5f0e8;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #9A3531;
+    color: white;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 40px;
+    color: #9A3531;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-style: italic;
+}
+
+main {
+    max-width: 800px;
+    width: 90%;
+    margin: 30px auto;
+    background-color: #f5f0e8;
+    padding: 30px;
+}
+
+#photo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#photo iframe {
+    width: 100%;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+    border: none;
+}
+
+figcaption {
+    color: #888;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+#description p {
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+blockquote {
+    padding: 15px 20px;
+    margin: 25px 0;
+    font-style: italic;
+    font-size: 20px;
+    color: #555;
+    background-color: #ede8df;
+    text-align: right;
+    border-right: 4px solid #9A3531;
+}
+
+#menu {
+    margin: 25px 0;
+}
+
+h2 {
+    color: #9A3531;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #9A3531;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+td {
+    padding: 8px 15px;
+    border-bottom: 1px solid #9A3531;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+input, select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+}
+
+
+button[type="submit"] {
+    background-color: #9A3531;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7a2a27;
+}
+
+footer {
+    background-color: #f5f0e8;
+    text-align: center;
+    padding: 20px;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+footer a {
+    color: #9A3531;
+    font-weight: bold;
+}
+
+footer address {
+    font-style: normal;
+    font-size: 15px;
+}
