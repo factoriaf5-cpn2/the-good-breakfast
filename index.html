@@ -1,2 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Urban Toast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">MENU</a></li>
+        <li><a href="#">DAILY OFFER</a></li>
+        <li><a href="#">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<!-- Your content goes here ↓↓↓ -->
+  <main class="container">
+    <h1>The good breakfast</h1>
+    <p class="paragraph">Here you will find all sorts of delicious treats</p>
+
+    <figure class="media">
+      <video class="video" controls playsinline>
+        <source src="resources/breakfast-video-2.webm" type="video/webm">
+        <source src="resources/breakfast-video-2.mp4" type="video/mp4">
+        Your browser does not support the video element. <a href="resources/breakfast-video-2.mp4">Download</a>
+      </video>
+      <figcaption class="media-caption">powered by biscuit.</figcaption>
+    </figure>
+
+    <p class="paragraph">From the oven with love</p>
+
+    <p class="paragraph-2">
+      Our commitment is to use impeccable sourcing and
+      <strong>quality ingredients</strong> to help you code. An ongoing
+      collaboration between the classroom staff and the development team allows
+      us to iterate our content and give our students the coding 'fruits and
+      vegetables' - mainly made of JavaScript - that they need to grow as a
+      healthy developer.
+    </p>
+
+    <blockquote class="quote">
+      <p class="paragraph-quote">"Good code & good coffee, everyday"</p>
+    </blockquote>
+
+    <table class="table">
+      <caption class="caption-table">Table of Coffees and Teas</caption>
+      <thead>
+        <tr>
+          <th>Coffees</th>
+          <th>Teas</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <ul>
+              <li>Café latte</li>
+              <li>Americano</li>
+              <li>Macchiato</li>
+              <li>Cappuccino</li>
+            </ul>
+          </td>
+          <td>
+            <ul>
+              <li>Earl Grey</li>
+              <li>Green Tea</li>
+              <li>Rooibos</li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="h2-form">Reserve here!</h2>
+
+    <form class="reservation-form" action="#" method="post" novalidate>
+      <label for="name">Customer name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <p class="paragraph-form">Choose an option</p>
+
+      <label class="radio">
+        <input type="radio" name="meal" value="Snack" required> Snack
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="meal" value="Breakfast"> Breakfast
+      </label>
+
+      <label for="people">Number of people</label>
+      <select name="people" id="people" required>
+        <option value="">Select</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+      </select>
+
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <a href="#">Contact us</a>
+    <p>Copyright © 2024 Urban Toast</p>
+    <p>Opening hours: Monday - Friday, 6:30 - 15:00</p>
+  </footer>
+</body>
+</html>
