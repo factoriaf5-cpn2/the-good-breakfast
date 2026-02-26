@@ -46,3 +46,28 @@ h2, h3 {
     color: #2F6BF7;
     margin-left: 25px;
 }
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse ;
+    width: 60%;
+    background-color: #FBBB8E;
+    box-shadow: 0 0 15px brown;
+}
+
+th{
+color: brown;
+padding: 12px;
+font-size: 20px;
+}
+
+td{
+padding: 12px;
+text-align: center;
+border-bottom: 1px solid brown;
+}
+
+tr:hover{
+background-color: #27C5F5 ;
+}
+
