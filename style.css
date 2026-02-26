@@ -130,3 +130,10 @@ iframe {
     border-radius: 10px;
 }
 
+figcaption {
+    text-align: center;
+    font-size: 14px;
+    color: brown;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
