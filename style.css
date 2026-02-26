@@ -1,0 +1,141 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #f0f2d5;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+}
+
+
+img {
+    display: block;    /* Convierte la imagen en un bloque */
+    margin-left: auto;  /* Empuja desde la izquierda */
+    margin-right: auto; /* Empuja desde la derecha */
+    width: 50%;         /* Opcional: ajusta el tamaño para que se vea el centrado */
+    border-radius: 10%;
+}
+
+
+
+.container {
+   
+    max-width: 900px;
+     margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navegación con los 4 elementos separados */
+nav {
+    background-color: #dee7c5;
+    padding: 20px 0;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around; /* Esto separa HOME, ABOUT US, MENU y CONTACT */
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #faedcd;
+}
+
+h1 {
+    color: #7a871b; /* Un color casi negro para el título principal */
+    font-style: normal;
+    text-align: center;
+}
+h2 {
+    color: #855b39;
+    font-style: normal;
+    text-align: center;
+}
+p {
+    text-align: center; /* Centra todos los párrafos */
+}
+p {
+    margin-left: 30px;
+    margin-right: 30px;
+    line-height: 1.6; /* De paso, esto separa las líneas para que no se vean apretadas */
+}
+CSS
+/* Contenedor general para dar margen arriba y abajo */
+.video-seccion {
+    margin: 40px 0;
+    text-align: center; 
+}
+
+/* Este es el cuadro que controla el tamaño del video */
+.video-contenedor {
+    width: 90%;            
+    max-width: 650px;      /* Aquí controlas qué tan grande es (puedes subirlo a 700px si quieres más) */
+    margin: 0 auto;        /* ¡ESTO ES LO QUE LO CENTRA! */
+    
+    position: relative;
+    padding-bottom: 50.6%; 
+    height: 0;
+    overflow: hidden;
+    border-radius: 17px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Una sombra para que se vea pro */
+}
+
+/* El video real dentro del contenedor */
+.video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+matcha-offer {
+    background-color: #ebf5e9; /* Un verde muy clarito */
+    border: 2px solid #4CAF50;  /* Verde matcha */
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+    text-align: center;
+    align-items: center;
+}
+
+.badge {
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-align: center;
+    align-items: center;
+}
+
+.matcha-offer p {
+    margin: 0; /* Para que no use el margen de los párrafos normales */
+    color: #2e7d32;
+    text-align: center;
+    align-items: center;
+}
+video { width: 100%; border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; background: white; }
+th, td { border: 1px solid #efc69d; padding: 12px; text-align: center; }
+th { background-color: #d4a373; color: white; }
+form { background: white; padding: 20px; border-radius: 10px; border: 1px solid #e6ccb2; }
+button { background: #855b39; color: white; border: none; padding: 10px; width: 100%; cursor: pointer; }
+footer { background: #e6ccb2; padding: 20px; text-align: center; margin-top: 30px; border-radius: 10px; }
+
+
