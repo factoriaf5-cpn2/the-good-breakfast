@@ -75,3 +75,14 @@ p{
     margin: 20px 25px;
     line-height: 1.5;
 }
+
+blockquote{
+    margin: 30px auto;
+    width: 60%;
+    background-color: #FBBB8E;
+    padding: 20px;
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px brown; 
+}
