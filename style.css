@@ -1,4 +1,10 @@
 
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: burlywood;
+color: brown;
+}
 
 nav {
     background-color: #27C5F5;
