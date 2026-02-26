@@ -109,3 +109,16 @@ input, select{
     border: none;
     border-radius: 5px;
 }
+
+input[type="submit"] {
+    background-color: burlywood;
+    color: brown;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #27C5F5;
+    transform: scale(1.05);
+}
