@@ -122,3 +122,11 @@ input[type="submit"]:hover {
     background-color: #27C5F5;
     transform: scale(1.05);
 }
+
+iframe {
+    display: block;
+    margin: 30px auto;
+    border: 3px solid brown;
+    border-radius: 10px;
+}
+
