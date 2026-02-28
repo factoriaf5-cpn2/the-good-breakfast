@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header>
     <nav>
         <ul>
             <li><a href="#">HOME</a></li> 
@@ -15,17 +16,19 @@
             <li><a href="#">CONTACT US</a></li>
         </ul>
     </nav>
+    </header>
+    <main>
     <h1 class="title">THE GOOD BREAKFAST</h1>
     <p class="center"> Here you will find all sorts of delicious treats</p>
+    <figure>
     <video class="video" controls width="640">
         <source src="istockphoto-1929446610-640_adpp_is.mp4" type="video/mp4">
     </video>
-    <footer>
-        <p class="center">From the oven with love</p>
-    </footer>
+    <figcaption>Powered by Biscuit</figcaption>
+    </figure>
 <p>Our commitment is to use impeccable sourcing and <strong>quality ingredients</strong> to help you code. An ongoing collaboration between the classroom staff and the development team allow us to iterate our content and give our students the coding 'fruits and vegetables' -mainly made of JavaScript- that they need to grow as a healthy developer.
 </p>
-<blockquote>Good code & good coffee, everyday</blockquote>
+<blockquote>Good code &amp; good coffee, everyday</blockquote>
 <table>
     <caption>Our menu </caption>
     <thead>
@@ -53,14 +56,17 @@
         </tr>
     </tbody>
 </table>
-<h2>Booking Here</h2>
-    <form>
-        <label> Customer Name:</label><br>
-        <input type="text" id="name" name="name" required><br><br>
-        <input type="radio" id="snack" name="meal" value="Snack" required>
-  <label for="snack">Snack</label><br>
+<h2>Reserva Aquí</h2>
+    <form method="post" action="#">
+        <label for="name"> Customer Name</label><br>
+        <input type="text" id="name" name="name" required/>
+        <fieldset>
+    <legend>Tipo de reservas</legend>
+        <input type="radio" id="snack" name="meal" value="Snack" required/>
+        <label for="snack">Snack</label><br>
         <input type="radio" id="breakfast" name="meal" value="Breakfast" required>
         <label for="breakfast"> Breakfast</label><br><br>
+        </fieldset>
     <label for="people">Number of people:</label><br>
 <select id="people" name="people" required>
   <option value="">--Select--</option>
@@ -71,7 +77,9 @@
 </select><br><br>
 <button type="submit">Submit</button> 
     </form>
+    </main>
     <footer>
+        <p>From the oven with love</p>
     <p>
         <a href="mailto:equipo@restaurante.com">Contact Us</a>
     </p>
